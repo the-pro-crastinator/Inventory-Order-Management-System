@@ -1,0 +1,11 @@
+# Maven build files
+target/
+
+# Compiled Java files
+out/
+
+# VS Code local settings
+.vscode/
+
+# Backup files
+pom-backup.xml
